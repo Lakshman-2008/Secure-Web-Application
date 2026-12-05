@@ -1,0 +1,117 @@
+
+/* Secure Web Application - Professional UI */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #071426, #102c4c, #164b70);
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 90%;
+    max-width: 550px;
+    padding: 40px 30px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.09);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 18px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+    color: #43e8d8;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+h2 {
+    color: #ffffff;
+    margin-top: 20px;
+}
+
+h3 {
+    color: #43e8d8;
+}
+
+p {
+    color: #d5e5f5;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+input {
+    display: block;
+    width: 100%;
+    max-width: 400px;
+    padding: 14px;
+    margin: 14px auto;
+    border: 1px solid #8ba5c5;
+    border-radius: 8px;
+    background: #ffffff;
+    color: #142b49;
+    font-size: 15px;
+    outline: none;
+}
+
+input:focus {
+    border: 2px solid #43e8d8;
+    box-shadow: 0 0 8px #43e8d8;
+}
+
+button {
+    width: 100%;
+    max-width: 400px;
+    padding: 14px;
+    margin: 12px auto;
+    background: #12b8a6;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #0e9589;
+    transform: translateY(-2px);
+}
+
+a {
+    display: inline-block;
+    margin: 12px;
+    color: #43e8d8;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+hr {
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    margin: 25px 0;
+}
+
+@media (max-width: 600px) {
+    .container {
+        padding: 25px 18px;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+}
