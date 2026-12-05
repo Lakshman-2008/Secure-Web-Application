@@ -1,0 +1,40 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Secure Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Welcome to Secure Web Application!</h1>
+
+        <h2>Secure User Dashboard</h2>
+
+        <p>You have successfully logged in.</p>
+
+        <p>Your authentication was successful.</p>
+
+        <hr>
+
+        <h3>Cyber Security Internship Project</h3>
+
+        <p>Account Status: Active</p>
+
+        <p>Security Status: Protected</p>
+
+        <p>Thank you for using our application!</p>
+
+        <form method="POST" action="{{ url_for('logout') }}">
+            <input type="hidden" name="csrf_token"
+                   value="{{ csrf_token() }}">
+            <button type="submit">Logout</button>
+        </form>
+
+    </div>
+
+</body>
+</html>
