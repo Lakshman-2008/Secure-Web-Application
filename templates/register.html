@@ -1,0 +1,25 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User Registration</title>
+</head>
+<body>
+    <h1>Create Account</h1>
+
+    <form method="POST" action="/register">
+
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+
+        <input type="email" name="email"
+               placeholder="Enter Email" required>
+
+        <input type="password" name="password"
+               placeholder="Enter Password (8+ characters)"
+               minlength="8" required>
+
+        <button type="submit">Register</button>
+
+    </form>
+</body>
+</html>
